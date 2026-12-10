@@ -3,7 +3,7 @@
  "package": "pybuildkite",
  "version": "1.0.0",
  "title": "مكتبة pybuildkite للغة APL",
- "description": "مكتبة pybuildkite للغة APL. كلمات عربية للغة APL تلف حزمة pybuildkite.",
+ "description": "إدارة خطوط التكامل عبر Buildkite بأسماء عربية: الوكلاء والبناءات والملاحظات.",
  "entry": "pybuildkite_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
